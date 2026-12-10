@@ -1,0 +1,23 @@
+{
+  "name": "todo-app-restful-api",
+  "version": "1.0.0",
+  "description": "To-Do list RESTful API built with Node.js core modules only",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "nodejs",
+    "rest-api",
+    "http",
+    "crud",
+    "todo"
+  ],
+  "author": "Hakim Athamnia",
+  "license": "MIT"
+}
